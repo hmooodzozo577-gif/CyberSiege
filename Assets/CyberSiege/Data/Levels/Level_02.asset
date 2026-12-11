@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c87aa1b711869140b39335f8c84b501, type: 3}
+  m_Name: Level_02
+  m_EditorClassIdentifier: CyberSiege.Runtime::CyberSiege.LevelDefinition
+  levelNumber: 2
+  titleKey: level.2.title
+  objectiveKey: level.2.objective
+  challengeKey: level.2.challenge
+  briefingKey: level.2.briefing
+  timeLimit: 90
+  startEnergy: 2
+  roomMap: {fileID: 4900000, guid: 14532890688209641bcc03080e1a5002, type: 3}
+  thumbnail: {fileID: 21300000, guid: 92c9c4f096f584449b49061bdaba1015, type: 3}
+  targets:
+  - serverId: SRV-02
+    cell: {x: 20, y: 10}
+    threatId: unauthorized_access
+    spawnTime: 0
+    clueVariant: 0
+    deviceTypeKey: device.auth_gateway
+  - serverId: SRV-03
+    cell: {x: 22, y: 7}
+    threatId: ddos
+    spawnTime: 0
+    clueVariant: 0
+    deviceTypeKey: device.web_frontend

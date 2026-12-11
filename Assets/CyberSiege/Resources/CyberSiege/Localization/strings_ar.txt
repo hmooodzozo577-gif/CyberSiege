@@ -1,0 +1,145 @@
+# Cyber Siege - Arabic string table (RTL). Written without diacritics; shaping and bidi are applied at runtime.
+app.title	حصار الشبكة
+app.subtitle	CYBER SIEGE
+app.tagline	مناوبة طوارئ في مركز البيانات
+menu.start	ابدأ
+menu.continue	تابع - المرحلة {0}
+menu.howto	طريقة اللعب
+menu.settings	الإعدادات
+menu.credits	الاعتمادات
+menu.quit	خروج
+menu.campaign_total	نقاط الحملة: {0}
+menu.version	الإصدار 1.0 · إنتاج وتطوير محمد زياد
+menu.noor	نور · محلل أمن سيبراني
+menu.ops	مساعد العمليات
+common.back	رجوع
+common.close	إغلاق
+common.confirm	تأكيد
+common.cancel	إلغاء
+confirm.quit_title	الخروج من اللعبة؟
+confirm.quit_body	تقدمك وإعداداتك محفوظة.
+confirm.restart_title	إعادة هذه المهمة؟
+confirm.restart_body	سيضيع تقدم الجولة الحالية.
+confirm.leave_title	مغادرة المهمة؟
+confirm.leave_body	ستعود إلى اختيار المهمات ولن تحفظ هذه الجولة.
+confirm.reset_title	إعادة كل التقدم؟
+confirm.reset_body	ستمسح المهمات المفتوحة وأفضل النتائج والنجوم، وتبقى إعداداتك كما هي.
+howto.title	طريقة اللعب
+howto.body	الهدف: تأمين كل خادم يطلق إنذارا قبل أن ينفد الوقت أو تصل سلامة الشبكة إلى الصفر.\nتحرك باستخدام WASD أو الأسهم. قف بجانب الخادم الذي يحمل علامة التحذير الحمراء واضغط E لفحصه.\nاقرأ الدليل ثم اختر إحدى الاستجابات الثلاث بالفأرة، أو بالأسهم مع Enter أو Space. تعرض كل استجابة تكلفتها من طاقة الحماية، وتعطل الاستجابة التي لا تكفي طاقتك لها.\nالاستجابة الصحيحة: 100 نقطة ويتأمن الخادم. الاستجابة الخاطئة: خصم 15 نقطة و8% من السلامة، ثم أعد القراءة وحاول مجددا.\nكل إنذار نشط يستنزف 0.35% من سلامة الشبكة في الثانية. يغلق Esc لوحة الفحص أو يوقف اللعبة مؤقتا.
+credits.title	الاعتمادات
+credits.body	حصار الشبكة | Cyber Siege.\nإنتاج وتطوير: محمد زياد.\nالمحرك: Unity 6000.3.25f1 مع حزم Input System و2D Tilemap و2D Pixel Perfect.\nالرسومات والصوت: رسومات بكسل وموسيقى وأصوات أصلية صنعت لهذا المشروع - الغرفة والشخصيات والمؤثرات والواجهة والموسيقى والمؤثرات الصوتية من حزمة التصميم الخاصة باللعبة، وبعض الرسومات والأصوات من Tools/gen_art.py و Tools/gen_audio.py. الشعار يستخدم أشكال حروف من خطي Chakra Petch و Noto Sans Arabic بترخيص SIL Open Font License 1.1.\nالخط: DejaVu Sans بترخيص Bitstream Vera مع تعديلات DejaVu في الملكية العامة (Fonts/LICENSE_DEJAVU.txt).\nجميع الحوادث في اللعبة سيناريوهات تدريبية خيالية.
+levels.title	اختيار المهمة
+levels.level_n	المرحلة {0}
+levels.locked	مغلقة
+levels.available	متاحة
+levels.completed	مكتملة
+levels.best	أفضل نتيجة: {0}
+levels.no_best	أفضل نتيجة: -
+levels.locked_hint	افز بالمهمة السابقة لفتح هذه المهمة.
+level.1.title	أول إنذار
+level.2.title	ضغط متعدد
+level.3.title	الحصار الأخير
+level.1.challenge	جهاز واحد · 100 ثانية · طاقة 1
+level.2.challenge	جهازان · 90 ثانية · طاقة 2
+level.3.challenge	3 أجهزة · 85 ثانية · طاقة 3
+level.1.objective	اعثر على الخادم الذي يطلق الإنذار، افحصه واحتو التهديد.
+level.2.objective	خادمان تحت الهجوم في الوقت نفسه. قم بتأمين الاثنين قبل انهيار الشبكة.
+level.3.objective	ثلاث هجمات، إحداها تتأخر. خطط لمسارك ولطاقة الحماية.
+level.1.briefing	نور، وصلنا أول إنذار في هذه المناوبة. أحد الخوادم يتصرف بشكل غريب. اذهب إليه واقرأ الدليل ثم اختر الاستجابة الصحيحة.
+level.2.briefing	انطلق إنذاران في صفوف الخوادم اليمنى. كل إنذار نشط يستنزف سلامة الشبكة، فتحرك بسرعة.
+level.3.briefing	هذا هو الحصار الأكبر. هجومان نشطان الآن وثالث سيضرب بعد 12 ثانية. طاقتك تكفي بالضبط، فلا تهدر أي خطوة.
+briefing.assistant	مساعد العمليات
+briefing.mission	المهمة {0}: {1}
+briefing.facts	الوقت {0} ثانية · طاقة الحماية {1} · الأهداف {2}
+briefing.objective_label	الهدف
+briefing.rules	• كل إنذار نشط يستنزف 0.35% من سلامة الشبكة في الثانية.\n• الاستجابة الصحيحة: 100 نقطة، وتخصم تكلفتها من طاقة الحماية.\n• الاستجابة الخاطئة: خصم 15 نقطة و8% من السلامة.\n• قم بتأمين كل الخوادم المجدولة قبل نفاد الوقت أو السلامة.
+briefing.tutorial	تدريب: تحرك باستخدام WASD أو الأسهم. قف بجانب الخادم الأحمر واضغط E لفحصه. تعرض كل استجابة تكلفتها من الطاقة، وتعطل الاستجابة التي لا تكفي طاقتك لها.
+briefing.controls	WASD أو الأسهم: الحركة · E: الفحص · Esc: إيقاف أو إغلاق
+briefing.start	ابدأ المهمة
+briefing.back	العودة للمهمات
+hud.level	المرحلة {0}/{1}
+hud.health	سلامة الشبكة
+hud.time	الوقت المتبقي
+hud.score	النقاط
+hud.energy	طاقة الحماية
+hud.targets	التأمين
+hud.objectives	الأهداف
+hud.map	الخريطة
+hud.controls	WASD أو الأسهم  حركة\nE  فحص\nEsc  إيقاف
+hud.awaiting	بانتظار تنبيهات جديدة
+hud.prompt_inspect	فحص الجهاز
+hud.state_standby	قيد المراقبة
+hud.state_alert	إنذار!
+hud.state_secured	تم التأمين
+hud.toast_secured	تم تأمين {0}
+hud.toast_alert	إنذار جديد على {0}
+hud.end_victory	تم تأمين الشبكة
+hud.end_defeat	تم اختراق الشبكة
+inspect.title	تهديد مكتشف
+inspect.secured_title	تم تأمين {0}
+inspect.device	الجهاز: {0} · {1}
+inspect.evidence	الدليل
+inspect.choose	اختر الاستجابة
+inspect.energy	طاقة الحماية: {0}/{1}
+inspect.cost	التكلفة {0}
+inspect.insufficient	طاقة حماية غير كافية
+inspect.wrong	استجابة خاطئة: خصم 15 نقطة و8% من السلامة. أعد قراءة الدليل.
+inspect.correct	100 نقطة · {0}
+inspect.close	إغلاق (Esc)
+device.file_server	خادم الملفات
+device.auth_gateway	بوابة المصادقة
+device.web_frontend	خادم الويب
+threat.malware.name	برمجية خبيثة
+threat.unauthorized_access.name	وصول غير مصرح به
+threat.ddos.name	هجوم حجب الخدمة
+threat.malware.clue.0	تشغيل ملف غير معروف مع تعديلات مفاجئة على ملفات الخادم.
+threat.malware.clue.1	عملية لم يثبتها أحد تعيد كتابة ملفات النظام وتنسخ نفسها إلى مجلدات أخرى.
+threat.unauthorized_access.clue.0	محاولات دخول متكررة ثم تسجيل دخول بحساب غير مصرح له.
+threat.unauthorized_access.clue.1	عشرات المحاولات الفاشلة لكلمة المرور في الساعة 03:00، ثم دخول ناجح من حساب بلا صلاحيات.
+threat.ddos.clue.0	تدفق كثيف لطلبات من مصادر متعددة يبطئ الخدمة.
+threat.ddos.clue.1	ارتفعت حركة المرور إلى 40 ضعف المعتاد من آلاف العناوين وتوقف الموقع عن الاستجابة.
+threat.malware.explain	برمجية خبيثة: عزل الخادم يمنع انتشار العدوى.
+threat.unauthorized_access.explain	وصول غير مصرح به: حظر الوصول ينهي جلسة المتسلل.
+threat.ddos.explain	هجوم حجب الخدمة (DDoS): جدار الحماية يرشح سيل الطلبات فتتعافى الخدمة.
+action.isolate_server	عزل الخادم
+action.block_access	حظر الوصول
+action.activate_firewall	تفعيل جدار الحماية
+pause.title	إيقاف مؤقت
+pause.resume	استئناف
+pause.restart	إعادة المهمة
+pause.settings	الإعدادات
+pause.quit	مغادرة المهمة
+settings.title	الإعدادات
+settings.language	اللغة
+settings.lang_ar	العربية
+settings.lang_en	English
+settings.music	الموسيقى
+settings.sfx	المؤثرات الصوتية
+settings.fullscreen	ملء الشاشة
+settings.reduce_flash	تقليل الوميض
+settings.progress	التقدم
+settings.reset	إعادة التقدم
+settings.reset_done	تمت إعادة التقدم وبقيت الإعدادات.
+victory.title	تم تأمين الشبكة
+victory.subtitle	تم تحييد جميع التهديدات!
+victory.raw	نقاط الاستجابة
+victory.time_bonus	مكافأة الوقت (2 × {0} ث)
+victory.health_bonus	مكافأة السلامة
+victory.total	النتيجة النهائية
+victory.stats	الوقت المتبقي {0} · السلامة {1}% · الأخطاء {2}
+victory.new_best	أفضل نتيجة جديدة!
+victory.next	المهمة التالية
+victory.retry	إعادة المهمة
+victory.levels	اختيار المهمات
+victory.back_levels	العودة لاختيار المهمات
+victory.campaign_done	اكتملت الحملة! مجموع النقاط: {0}
+victory.unlocked	تم فتح المهمة {0}
+gameover.title	تم اختراق الشبكة
+gameover.reason_time	نفد الوقت قبل تأمين جميع الخوادم.
+gameover.reason_health	وصلت سلامة الشبكة إلى الصفر.
+gameover.secured	الخوادم التي تم تأمينها: {0}/{1}
+gameover.raw	نقاط الاستجابة: {0}
+gameover.hint	نصيحة: اقرأ الدليل بعناية، فالاستجابة الخاطئة تكلف من سلامة الشبكة.
+gameover.retry	أعد المحاولة
+gameover.levels	اختيار المهمات
+gameover.menu	القائمة الرئيسية

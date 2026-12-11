@@ -1,0 +1,145 @@
+# Cyber Siege - English string table. One "key<TAB>value" per line. Use \n for a line break.
+app.title	CYBER SIEGE
+app.subtitle	حصار الشبكة
+app.tagline	Data-center emergency shift
+menu.start	Start
+menu.continue	Continue - Level {0}
+menu.howto	How to Play
+menu.settings	Settings
+menu.credits	Credits
+menu.quit	Quit
+menu.campaign_total	Campaign score: {0}
+menu.version	v1.0 · Produced and developed by Mohammed Ziyad
+menu.noor	Noor · Security analyst
+menu.ops	Ops Assistant
+common.back	Back
+common.close	Close
+common.confirm	Confirm
+common.cancel	Cancel
+confirm.quit_title	Quit the game?
+confirm.quit_body	Your progress and settings are saved.
+confirm.restart_title	Restart this mission?
+confirm.restart_body	Progress in the current round will be lost.
+confirm.leave_title	Leave the mission?
+confirm.leave_body	You will return to mission select. This round will not be saved.
+confirm.reset_title	Reset all progress?
+confirm.reset_body	Unlocked missions, best scores and stars will be cleared. Your settings stay.
+howto.title	How to Play
+howto.body	Goal: secure every server that raises an alert before the timer or network health reaches zero.\nMove with WASD or the arrow keys. Stand next to a server with a red warning and press E to inspect it.\nRead the evidence, then choose one of three responses with the mouse, or with the arrow keys and Enter / Space. Each response shows its protection-energy cost; one you cannot afford is disabled.\nCorrect response: +100 points and the server is secured. Wrong response: -15 points and -8% health - read again and retry.\nEvery active alert drains 0.35% network health per second. Esc closes the inspection panel or pauses the game.
+credits.title	Credits
+credits.body	Cyber Siege | حصار الشبكة.\nProduced and developed by Mohammed Ziyad.\nEngine: Unity 6000.3.25f1 with Input System, 2D Tilemap and 2D Pixel Perfect packages.\nArt and audio: original pixel art, music and sound made for this project - the room, characters, effects, interface, music and sound effects come from the game's own design bundle, a few sprites and sounds from Tools/gen_art.py and Tools/gen_audio.py. The wordmark uses glyph outlines from Chakra Petch and Noto Sans Arabic (SIL Open Font License 1.1).\nFont: DejaVu Sans - Bitstream Vera license with public-domain DejaVu changes (Fonts/LICENSE_DEJAVU.txt).\nAll incidents in the game are fictional training scenarios.
+levels.title	Select Mission
+levels.level_n	Level {0}
+levels.locked	Locked
+levels.available	Available
+levels.completed	Completed
+levels.best	Best: {0}
+levels.no_best	Best: -
+levels.locked_hint	Win the previous mission to unlock.
+level.1.title	First Alert
+level.2.title	Multiple Alerts
+level.3.title	Final Siege
+level.1.challenge	1 device · 100 s · energy 1
+level.2.challenge	2 devices · 90 s · energy 2
+level.3.challenge	3 devices · 85 s · energy 3
+level.1.objective	Find the server raising an alert, inspect it and contain the threat.
+level.2.objective	Two servers are under attack at the same time. Secure both before the network fails.
+level.3.objective	Three attacks, one arriving late. Plan your route and your protection energy.
+level.1.briefing	Noor, we have the first alert of the shift. One server is behaving strangely. Walk over, read the evidence and choose the right response.
+level.2.briefing	Two alerts just fired on the right-hand racks. Every active alert drains network health, so move fast.
+level.3.briefing	This is the big one. Two attacks are live now and a third will hit at 12 seconds. You have exactly enough energy - do not waste a move.
+briefing.assistant	Ops Assistant
+briefing.mission	Mission {0}: {1}
+briefing.facts	Time limit {0} s · Protection energy {1} · Targets {2}
+briefing.objective_label	Objective
+briefing.rules	• Each active alert drains 0.35% network health per second.\n• Correct response: +100 points; it spends its protection-energy cost.\n• Wrong response: -15 points and -8% health.\n• Secure every scheduled server before time or health runs out.
+briefing.tutorial	Training: move with WASD or the arrow keys. Stand next to the red server and press E to inspect it. Each response shows its energy cost; a response you cannot afford is disabled.
+briefing.controls	WASD / Arrows: move · E: inspect · Esc: pause or close
+briefing.start	Start Mission
+briefing.back	Back to missions
+hud.level	Level {0}/{1}
+hud.health	Network Health
+hud.time	Time Left
+hud.score	Score
+hud.energy	Protection Energy
+hud.targets	Secured
+hud.objectives	Objectives
+hud.map	Map
+hud.controls	WASD / Arrows  move\nE  inspect\nEsc  pause
+hud.awaiting	Awaiting new alerts
+hud.prompt_inspect	Inspect device
+hud.state_standby	Standby
+hud.state_alert	Alert!
+hud.state_secured	Secured
+hud.toast_secured	{0} secured
+hud.toast_alert	New alert on {0}
+hud.end_victory	NETWORK SECURED
+hud.end_defeat	NETWORK BREACHED
+inspect.title	Threat detected
+inspect.secured_title	{0} secured
+inspect.device	Device: {0} · {1}
+inspect.evidence	Evidence
+inspect.choose	Choose a response
+inspect.energy	Protection energy: {0}/{1}
+inspect.cost	Cost {0}
+inspect.insufficient	Insufficient protection energy
+inspect.wrong	Wrong response: -15 points and -8% health. Read the evidence again.
+inspect.correct	+100 · {0}
+inspect.close	Close (Esc)
+device.file_server	File Server
+device.auth_gateway	Authentication Gateway
+device.web_frontend	Web Front-end
+threat.malware.name	Malware
+threat.unauthorized_access.name	Unauthorized Access
+threat.ddos.name	DDoS Attack
+threat.malware.clue.0	An unknown program ran and began modifying server files.
+threat.malware.clue.1	A process nobody installed is rewriting system files and copying itself into other folders.
+threat.unauthorized_access.clue.0	Repeated failed sign-ins were followed by a session on an unauthorized account.
+threat.unauthorized_access.clue.1	Dozens of failed passwords at 03:00, then a successful login from an account with no access rights.
+threat.ddos.clue.0	A surge of requests from many sources is overwhelming the service.
+threat.ddos.clue.1	Traffic jumped to 40 times the normal level from thousands of addresses and the site stopped responding.
+threat.malware.explain	Malware: isolating the server stops the infection from spreading.
+threat.unauthorized_access.explain	Unauthorized access: blocking access ends the intruder's session.
+threat.ddos.explain	DDoS: the firewall filters the flood of requests so the service recovers.
+action.isolate_server	Isolate Server
+action.block_access	Block Access
+action.activate_firewall	Activate Firewall
+pause.title	Paused
+pause.resume	Resume
+pause.restart	Restart mission
+pause.settings	Settings
+pause.quit	Leave mission
+settings.title	Settings
+settings.language	Language
+settings.lang_ar	العربية
+settings.lang_en	English
+settings.music	Music
+settings.sfx	Sound effects
+settings.fullscreen	Fullscreen
+settings.reduce_flash	Reduce flashing
+settings.progress	Progress
+settings.reset	Reset progress
+settings.reset_done	Progress reset. Settings were kept.
+victory.title	NETWORK SECURED
+victory.subtitle	All threats have been neutralized!
+victory.raw	Response points
+victory.time_bonus	Time bonus (2 × {0} s)
+victory.health_bonus	Health bonus
+victory.total	Final score
+victory.stats	Time left {0} · Health {1}% · Mistakes {2}
+victory.new_best	New best score!
+victory.next	Next mission
+victory.retry	Replay mission
+victory.levels	Mission select
+victory.back_levels	Back to mission select
+victory.campaign_done	Campaign complete! Total score: {0}
+victory.unlocked	Mission {0} unlocked
+gameover.title	NETWORK BREACHED
+gameover.reason_time	Time ran out before every server was secured.
+gameover.reason_health	Network health reached zero.
+gameover.secured	Servers secured: {0}/{1}
+gameover.raw	Response points: {0}
+gameover.hint	Tip: read the evidence carefully - a wrong response costs health.
+gameover.retry	Try again
+gameover.levels	Mission select
+gameover.menu	Main menu

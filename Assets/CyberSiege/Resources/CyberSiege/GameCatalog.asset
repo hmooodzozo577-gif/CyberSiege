@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5cf4692ceb663f4484e420b7ce7d0b9, type: 3}
+  m_Name: GameCatalog
+  m_EditorClassIdentifier: CyberSiege.Runtime::CyberSiege.GameCatalog
+  levels:
+  - {fileID: 11400000, guid: c3af1d9703a85174d94995efcd4d4ad1, type: 2}
+  - {fileID: 11400000, guid: 72496eb9a0c716349aede3ae0e276433, type: 2}
+  - {fileID: 11400000, guid: 9b343b617180b124198a5a10a8dc71ce, type: 2}
+  threats:
+  - {fileID: 11400000, guid: 653e63d5e9a65b64b9ca44f39fb7ef7b, type: 2}
+  - {fileID: 11400000, guid: 3c5cecae135be194fbc80d0b0a4fadf2, type: 2}
+  - {fileID: 11400000, guid: af8701a9282312c4cbd89e2e72ba048f, type: 2}
+  actions:
+  - {fileID: 11400000, guid: 0c0b60743a48e2e4f8646d197d9b6e07, type: 2}
+  - {fileID: 11400000, guid: f6dda460a14000f4dbb0ee4f59cfd416, type: 2}
+  - {fileID: 11400000, guid: 174e8cc37fef83848a07aca6e7bbcd16, type: 2}
+  roomMap: {fileID: 4900000, guid: 14532890688209641bcc03080e1a5002, type: 3}
+  fonts:
+    regular: {fileID: 12800000, guid: 10f1be0be03163e429783d8d94057385, type: 3}
+    bold: {fileID: 12800000, guid: e737ddfee7b35af4cb4481ceb7f3b0e1, type: 3}
+    mono: {fileID: 12800000, guid: 2cf1ea1e040a10143bcc18a83a40a0e1, type: 3}
+  world:
+    rackStable: {fileID: 21300000, guid: 0c11706e0840e07428a4b4686591ec19, type: 3}
+    rackActive: {fileID: 21300000, guid: f96ff37ba773c6a428e9f2438dc77672, type: 3}
+    rackSecured: {fileID: 21300000, guid: 9093f449f30f30c4a9c6cc7b4565bc40, type: 3}
+    rackDecor:
+    - {fileID: 21300000, guid: 0c11706e0840e07428a4b4686591ec19, type: 3}
+    glow: {fileID: 21300000, guid: 413bf6ceae225f144a606e7f9637f5dd, type: 3}
+    statusStable: {fileID: 21300000, guid: 65c99a7055a6aa8469eb6d8d9f6696fc, type: 3}
+    statusAlert: {fileID: 21300000, guid: 79a8f5afc919bec4cb567ee30a461f80, type: 3}
+    statusSecured: {fileID: 21300000, guid: 218b7654aef6344408cb72dfee058f8e, type: 3}
+    rackShadow: {fileID: 21300000, guid: 3c5b4ec6d3b1c0e4aac987b07360cbb9, type: 3}
+    playerShadow: {fileID: 21300000, guid: bebb94d511f7fb54c97da2e12f54ffe4, type: 3}
+    alertGlow:
+    - {fileID: 21300000, guid: 731359ff46396dc41b2b176d342318df, type: 3}
+    - {fileID: 21300000, guid: 186ad66c81a02b3488abf3848f407806, type: 3}
+    - {fileID: 21300000, guid: 27fcf226b0c269345b87e9e20bccf6cb, type: 3}
+    - {fileID: 21300000, guid: 42bfdb407577315408a887c6a6575799, type: 3}
+    alertStatic: {fileID: 21300000, guid: ee79c4c030b585e4992e42a9a02a6f20, type: 3}
+    securedLockIn:
+    - {fileID: 21300000, guid: b53c1dd2ec7febe4ba248b63f10c340c, type: 3}
+    - {fileID: 21300000, guid: c64f9fca38a3ccf49bab18210eec3552, type: 3}
+    - {fileID: 21300000, guid: 8d71cdd1bed58384eab5616b1a651adc, type: 3}
+    - {fileID: 21300000, guid: 28bab8645df64ca4abed3375ee8a0378, type: 3}
+    - {fileID: 21300000, guid: 029736123d3d8e44591140c8be81bba8, type: 3}
+    scanBeam:
+    - {fileID: 21300000, guid: c775fbaca213b0747bbfb2a003179494, type: 3}
+    - {fileID: 21300000, guid: 5c8b5abd1fcb8c04eb8d5461948365f2, type: 3}
+    - {fileID: 21300000, guid: 657c20e9dd9f2f240afa953a064edb9f, type: 3}
+    errorX:
+    - {fileID: 21300000, guid: 5f802b3d7664ebf4d99a82cfcf9a60d4, type: 3}
+    - {fileID: 21300000, guid: 369059e8002b2fc40a35d5f49649c9fc, type: 3}
+    - {fileID: 21300000, guid: 585efdc3be35acd4481194587d7e1328, type: 3}
+    proximityRing:
+    - {fileID: 21300000, guid: cfc2a61ee9eb1e1469638e0572fc540a, type: 3}
+    - {fileID: 21300000, guid: ef554002201d77f418d1832a8ea2c5d2, type: 3}
+    noor:
+      idle:
+        down:
+        - {fileID: 21300000, guid: 4aab589bbb2940547bbd6bced50fb34e, type: 3}
+        - {fileID: 21300000, guid: c73346d541974624591452b135b12c34, type: 3}
+        up:
+        - {fileID: 21300000, guid: b1e9509936aa70743a4c3dcfc81d1cee, type: 3}
+        - {fileID: 21300000, guid: b9eae2641badcc44298f42dcf7b37e40, type: 3}
+        left:
+        - {fileID: 21300000, guid: 6a842d79ad7b09f499ad938563c68638, type: 3}
+        - {fileID: 21300000, guid: 2fe670a9f3a486642ac1c52028145079, type: 3}
+        right:
+        - {fileID: 21300000, guid: 0c1958d3d0ac9364189e8a88f26656fa, type: 3}
+        - {fileID: 21300000, guid: a270ac9a5ed4e594cbf25f5d77fcfb02, type: 3}
+      walk:
+        down:
+        - {fileID: 21300000, guid: 4c8bcdbede984744fbc9a39fda6412fc, type: 3}
+        - {fileID: 21300000, guid: c4ac1120c988a6446ad2b6f66e26af50, type: 3}
+        - {fileID: 21300000, guid: 18a80fd8789f8124a90964b4b45836b7, type: 3}
+        - {fileID: 21300000, guid: 4aad06be4bbed344d9724002a2aa5b70, type: 3}
+        up:
+        - {fileID: 21300000, guid: 34cda648e0cdb40458c062bf3452ab3d, type: 3}
+        - {fileID: 21300000, guid: 5bf8df7af54de8d41b1a82c7e4090f9b, type: 3}
+        - {fileID: 21300000, guid: a0f1cc90875c24f408f23f6222219da4, type: 3}
+        - {fileID: 21300000, guid: abead72e6f61e374682cdb66b2113cd0, type: 3}
+        left:
+        - {fileID: 21300000, guid: 95341416a5cd9da46b4d95f8b8993b43, type: 3}
+        - {fileID: 21300000, guid: 6a711a8ae223d3940986546ac1908ef4, type: 3}
+        - {fileID: 21300000, guid: 6a93d51c776f45145a66bf153fffe84f, type: 3}
+        - {fileID: 21300000, guid: a8f023201dbec2d4a9794642afefa100, type: 3}
+        right:
+        - {fileID: 21300000, guid: 5a5801a975e0d9748a88c63df8932b4e, type: 3}
+        - {fileID: 21300000, guid: 83c785347a8fbf442a74eb7fc76387a2, type: 3}
+        - {fileID: 21300000, guid: 9acad7741b924374b8c4aedbc7957a74, type: 3}
+        - {fileID: 21300000, guid: 96f46306e1a2e664f9c1e5d204380555, type: 3}
+      inspect:
+        down:
+        - {fileID: 21300000, guid: 91664efd046160b4f9c1bb588ad67d88, type: 3}
+        - {fileID: 21300000, guid: 4bd45b4856a9d7d4b8945a7ed3daae2b, type: 3}
+        - {fileID: 21300000, guid: bb431f86ab636374eb0e7ccf8265ac8e, type: 3}
+        up:
+        - {fileID: 21300000, guid: 1343d0a2921f3f943bcd8f7f62919834, type: 3}
+        - {fileID: 21300000, guid: 7372a95e9983565448ee911aa9901423, type: 3}
+        - {fileID: 21300000, guid: d9473f6b05f6ab84dbde73bee88041d3, type: 3}
+        left:
+        - {fileID: 21300000, guid: 4152cc743eec8864db3ce5d564e82b61, type: 3}
+        - {fileID: 21300000, guid: 856049390c8ceb4478ca08ae49cf796d, type: 3}
+        - {fileID: 21300000, guid: 9b9ef86165ca5aa49a9fcdffbbca30c9, type: 3}
+        right:
+        - {fileID: 21300000, guid: 289fd9c94f0353c4aa1397b8513afc2a, type: 3}
+        - {fileID: 21300000, guid: 1900661daab58e346a5af377357a687b, type: 3}
+        - {fileID: 21300000, guid: ef70cb66ef88920469e581cee4c33534, type: 3}
+  ui:
+    panel: {fileID: 21300000, guid: 11fcf2f4ed2236346bdae73c124cb7d1, type: 3}
+    panelAlert: {fileID: 21300000, guid: 8b7acf1f4dea451448b3392041831278, type: 3}
+    panelSuccess: {fileID: 21300000, guid: 873fa7fd4f844e24b95760a7ccffc225, type: 3}
+    panelDim: {fileID: 21300000, guid: c885d1d121720324d9d1fe25b99531e3, type: 3}
+    card: {fileID: 21300000, guid: 11fcf2f4ed2236346bdae73c124cb7d1, type: 3}
+    btnNormal: {fileID: 21300000, guid: 5f6ef7e547a44db46b00ca25855cd6bf, type: 3}
+    btnHover: {fileID: 21300000, guid: 46d9043aee19cf04ba1ba5052ce8af0c, type: 3}
+    btnFocus: {fileID: 21300000, guid: 46a0ed651a46a2c49a345e3100efc787, type: 3}
+    btnPressed: {fileID: 21300000, guid: 097fe11174a30984ea120f9186c82724, type: 3}
+    btnDisabled: {fileID: 21300000, guid: 8bd6fb18705f1af4fab7039bee50c29a, type: 3}
+    barBg: {fileID: 21300000, guid: a6689ee99a9b0af46951a8ba80978781, type: 3}
+    barFill: {fileID: 21300000, guid: 2b80af30b07ec114a9221f4cf009d45f, type: 3}
+    sliderHandle: {fileID: 21300000, guid: 31165f61409c4dc4e972dcc1baec40be, type: 3}
+    toggleBox: {fileID: 21300000, guid: 88dae9bf0e1358640838e39518bca458, type: 3}
+    toggleCheck: {fileID: 21300000, guid: ecc4631521720f0419739323f90e13f9, type: 3}
+    keycap: {fileID: 21300000, guid: 3e90f05e96ec85a438c49cff92df6143, type: 3}
+    white: {fileID: 21300000, guid: e8897369d33656046a76bdb4ddc120f6, type: 3}
+    starFull: {fileID: 21300000, guid: f922a8119bb03e848b53b82c7a0fd668, type: 3}
+    starEmpty: {fileID: 21300000, guid: 6c8c636b7224d1d47ba4056a0b39fd54, type: 3}
+    logo: {fileID: 21300000, guid: 8f2273c7a178e30449144c1180f279da, type: 3}
+    brandLockup: {fileID: 21300000, guid: 0f48a5fe17ee29b4f85c81338603e13f, type: 3}
+    menuBackground: {fileID: 21300000, guid: ceb2de18541378f40a8be55b279a599c, type: 3}
+    portraitNoor: {fileID: 21300000, guid: f70747aefa233664a93f08ef2bbb8d1c, type: 3}
+    portraitOps: {fileID: 21300000, guid: b3d2f5c517d47c3428fe38c044f37b9d, type: 3}
+    levelThumbs:
+    - {fileID: 21300000, guid: 7d8391ba01f6d204f8d3480df526c03c, type: 3}
+    - {fileID: 21300000, guid: 92c9c4f096f584449b49061bdaba1015, type: 3}
+    - {fileID: 21300000, guid: 5d2259b4b4a7f174e8074dd0ab77f0f5, type: 3}
+    iconClock: {fileID: 21300000, guid: 06bb4067ccb1d2e459a5b9093c99c33b, type: 3}
+    iconHealth: {fileID: 21300000, guid: 98a6dab0d0e0a3646a0e38cc37fbb6f2, type: 3}
+    iconScore: {fileID: 21300000, guid: 8e88a495ef47b8c4d918ab4b8daa79a0, type: 3}
+    iconEnergy: {fileID: 21300000, guid: 5bd1f291cc6ae3e46b2e16cbf9b4107d, type: 3}
+    iconPause: {fileID: 21300000, guid: d98aaf04fd9787645a4a7b568c5b7299, type: 3}
+    iconGear: {fileID: 21300000, guid: 43743ec472b6edd4ca173cd0a87c9865, type: 3}
+    iconBack: {fileID: 21300000, guid: 2814502644e943d4f95a6e62d276eb11, type: 3}
+    iconClose: {fileID: 21300000, guid: 27f691d9f79e9694f8f7ed0e0dc4d669, type: 3}
+    iconLock: {fileID: 21300000, guid: f3bc18735c67f054e8c88b9cecdac52e, type: 3}
+    iconCheck: {fileID: 21300000, guid: 09d126365079b2441b0ed9ffb9882123, type: 3}
+    iconPlay: {fileID: 21300000, guid: 644c2509f9440ca46849724bda574e7f, type: 3}
+    iconRetry: {fileID: 21300000, guid: 90a5c11c23a289b4b8f3b52e62eb6e64, type: 3}
+    iconLevels: {fileID: 21300000, guid: 9c968282516e8084da7319e8084706fb, type: 3}
+    iconHome: {fileID: 21300000, guid: 26edd18a68f41ac43a471ee161aa241e, type: 3}
+    iconInfo: {fileID: 21300000, guid: a331e1ec70809454398bc8768ba00229, type: 3}
+    iconCredits: {fileID: 21300000, guid: 798e6084ce286354e99a5fa7f2f3fc64, type: 3}
+    iconQuit: {fileID: 21300000, guid: 6c7715c42094ba440b540b26ba2c5267, type: 3}
+    iconMusic: {fileID: 21300000, guid: 90c5cb6bb137bad4cbe7803ef4fe6023, type: 3}
+    iconSfx: {fileID: 21300000, guid: b224ef6fdc07ae643965a86de591505a, type: 3}
+    iconFlash: {fileID: 21300000, guid: b8bb575e5b9bba843bdf3988c614a6db, type: 3}
+    iconLanguage: {fileID: 21300000, guid: f5bb9b561bc67654390d5bff84266856, type: 3}
+    iconFullscreen: {fileID: 21300000, guid: 983f1dc54f20ce4419557e0a16190f08, type: 3}
+    iconTarget: {fileID: 21300000, guid: 817545ee56852774a951498c770358a5, type: 3}
+    markerDot: {fileID: 21300000, guid: 7160e086cbb8ffd43a1d5d3b822f4810, type: 3}
+    markerPlayer: {fileID: 21300000, guid: 1a715568641e2ed4d9bb78e8e3c2b906, type: 3}
+    statusAlert: {fileID: 21300000, guid: dc592fac5e07c9843a19863baab490f3, type: 3}
+    statusStable: {fileID: 21300000, guid: c10182610a5b3184fb6afe4476e8fbaf, type: 3}
+    statusSecured: {fileID: 21300000, guid: fbba9444bc86bf24e9a5a87539c7c1cf, type: 3}
+  audio:
+    musicMenu: {fileID: 8300000, guid: 879338b8d239d374286cac6b2bc75e72, type: 3}
+    musicGameplay: {fileID: 8300000, guid: 822199d482750d34884292da48386967, type: 3}
+    ambience: {fileID: 8300000, guid: 4cea77e560ceb6c4dba97a3e14402bbe, type: 3}
+    uiMove: {fileID: 8300000, guid: ac7ee45f61181c14aa7ac2c18664870e, type: 3}
+    uiClick: {fileID: 8300000, guid: 61a3e1dc382a2144ab15bbada153655c, type: 3}
+    uiBack: {fileID: 8300000, guid: df09be2d574048c49acf1e411030c31c, type: 3}
+    alert: {fileID: 8300000, guid: ddab876cc04a0c84ba218ccc97870f21, type: 3}
+    inspectOpen: {fileID: 8300000, guid: 301c5b31e71dc6447a3277cc9ebf5a14, type: 3}
+    correct: {fileID: 8300000, guid: 39e5a8b9749f4814f884091163ef103a, type: 3}
+    wrong: {fileID: 8300000, guid: edd28f0e0b5fb3246b1a2183aa99e394, type: 3}
+    denied: {fileID: 8300000, guid: fda638ba923ce4e41badc37b6166c1e0, type: 3}
+    criticalTick: {fileID: 8300000, guid: 4f3d275e0a583b34886ed0e70fba9840, type: 3}
+    victory: {fileID: 8300000, guid: 3425a3f0d524ae347816ee331c978fce, type: 3}
+    defeat: {fileID: 8300000, guid: 513a6a7f5f9de3f449f99a64230082a3, type: 3}
+    securedPing: {fileID: 8300000, guid: e24fa61ff2098b443b330acf37399187, type: 3}

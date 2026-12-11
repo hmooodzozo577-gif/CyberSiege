@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c87aa1b711869140b39335f8c84b501, type: 3}
+  m_Name: Level_01
+  m_EditorClassIdentifier: CyberSiege.Runtime::CyberSiege.LevelDefinition
+  levelNumber: 1
+  titleKey: level.1.title
+  objectiveKey: level.1.objective
+  challengeKey: level.1.challenge
+  briefingKey: level.1.briefing
+  timeLimit: 100
+  startEnergy: 1
+  roomMap: {fileID: 4900000, guid: 14532890688209641bcc03080e1a5002, type: 3}
+  thumbnail: {fileID: 21300000, guid: 7d8391ba01f6d204f8d3480df526c03c, type: 3}
+  targets:
+  - serverId: SRV-01
+    cell: {x: 9, y: 6}
+    threatId: malware
+    spawnTime: 0
+    clueVariant: 0
+    deviceTypeKey: device.file_server
